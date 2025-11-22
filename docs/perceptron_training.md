@@ -7,7 +7,7 @@ subtitle: "Implementing training method for perceptrons and introduction to hidd
 
 ## Accompanying Notebooks:
 
-<a href="https://colab.research.google.com/drive/1pU9lr3UlpLMr_vG7bcAc9Ad20PI-bGbR#scrollTo=e6aa7489" target="_blank">
+<a href="https://colab.research.google.com/drive/1pU9lr3UlpLMr_vG7bcAc9Ad20PI-bGbR" target="_blank">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open the Complementary Notebook In Colab">
 </a>
 
